@@ -2,14 +2,17 @@
 
 > A quiet place to write what's on your mind — and be met, not managed. A calm AI companion for reflection. Quiet Light, Quiet Sun, Quiet Moon. Not a coach. Not a clinic. Not therapy, not a medical device, and not a substitute for professional care.
 
-Quiet Light (also called Quiet Light Illuminations) is made by Dagaz Apps LLC, an independent app studio organized in the State of Florida, United States. Current version: 1.4.1. Support: support@quietlight.app.
+Quiet Light (also called Quiet Light Illuminations) is made by Dagaz Apps LLC, an independent app studio organized in the State of Florida, United States. Current version: 1.4.2. Support: support@quietlight.app.
 
 It is free to download on the App Store (iOS) and Google Play (Android).
 
 ## Product
 
+- Help one tap away uses the line for your country, and Find a Helpline everywhere else
+- Quiet Sun and Quiet Moon, more room each day and month, Memory Garden and Threads of Light
+- Memory Garden can stop gathering phrases
+- Privacy and Terms 1.3.1, with the minimum age that applies where you live
 - A monthly rhythm for signed-in accounts, with a quiet pause when the month is complete
-- Privacy and Terms open the live quietlight.app pages, and can be asked for again when they change
 - A lantern glow at launch, skipped when Reduce Motion is on
 - Write what's here and be met, not managed
 - A daily Silence sit before you write, with a gentle return to the page
@@ -28,8 +31,8 @@ It is free to download on the App Store (iOS) and Google Play (Android).
 - [About](https://quietlight.app/about/): mission, companions, what it is and is not
 - [Plans](https://quietlight.app/plans/): what Free and Premium include
 - [Updates](https://quietlight.app/changelog/): version history
-- [Terms](https://quietlight.app/terms/): Terms of Service (version 1.3.0)
-- [Privacy](https://quietlight.app/privacy/): Privacy Policy (version 1.3.0)
+- [Terms](https://quietlight.app/terms/): Terms of Service (version 1.3.1)
+- [Privacy](https://quietlight.app/privacy/): Privacy Policy (version 1.3.1)
 - [Safety](https://quietlight.app/safety/): public crisis protocol
 - [Disclaimer](https://quietlight.app/disclaimer/): not therapy, not a medical device
 - [Delete account](https://quietlight.app/delete-account/): how to delete an account

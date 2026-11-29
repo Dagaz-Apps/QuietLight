@@ -2,7 +2,19 @@
 
 Newest first. [Full history on the site →](https://quietlight.app/changelog/)
 
-## 1.4.1 · Latest · October 31, 2026
+## 1.4.2 · Latest · November 28, 2026
+
+**Regional help, a quieter Premium story, Memory Garden choice & Terms 1.3.1**
+
+- **Help where you are** — one tap away uses the line for your country when we list it, and Find a Helpline everywhere else
+- **Premium, named plainly** — Quiet Sun and Quiet Moon, more room each day and month, Memory Garden and Threads of Light; Quiet Light is free, and also in Premium
+- **Memory Garden** — you can stop phrases from gathering; what is already there stays until you let it go
+- **Terms & Privacy 1.3.1** — the minimum age that applies where you live; if Quiet Light stops, you'll be told first
+- **Companions** — they answer what you actually said, and use your name rarely
+
+---
+
+## 1.4.1 · Update · October 31, 2026
 
 **A monthly rhythm, live Privacy and Terms & a lantern at launch**
 
