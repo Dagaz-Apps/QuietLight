@@ -2,7 +2,20 @@
 
 Newest first. [Full history on the site →](https://quietlight.app/changelog/)
 
-## 1.4.2 · Latest · November 28, 2026
+## 1.5.0 · Latest · December 22, 2026
+
+**A quieter home, words that stay, and a lock if you want one**
+
+- **The present moment** — Home keeps the greeting and the companion you chose. The page is quieter and easier to read.
+- **If a reply can't be sent** — your words stay in the box, with a plain line for what happened.
+- **Lock Quiet Light** — Face ID, fingerprint, or the phone's passcode, if you turn it on.
+- **Age, only as a range** — where a store shares an age range, Quiet Light keeps only "under 18" or "18 and over."
+- **Memory Garden** — a phrase opens with the companion it was gathered with.
+- **Terms & Privacy 1.3.2** — Privacy notes that age-range answer. Terms 15(d) is gone.
+
+---
+
+## 1.4.2 · Update · November 28, 2026
 
 **Regional help, a quieter Premium story, Memory Garden choice & Terms 1.3.1**
 
