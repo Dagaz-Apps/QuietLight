@@ -38,7 +38,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png" />
   <link rel="icon" type="image/png" sizes="1024x1024" href="/images/favicon.png" />
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <link rel="stylesheet" href="/css/site-nav.css?v=20261029">
+  <link rel="stylesheet" href="/css/site-nav.css?v=20261223">
   <link rel="stylesheet" href="/css/site-motion.css?v=20261029">
   <script>(function(d){d.classList.add("js");try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("motion-ok")}catch(e){}})(document.documentElement);</script>
  
@@ -549,6 +549,7 @@
       align-items: center;
       gap: 8px;
       margin-top: 0;
+      min-height: 44px;
       padding: 10px 18px;
       font-size: 0.88rem;
       font-weight: 500;
@@ -618,8 +619,11 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      width: 36px;
-      height: 36px;
+      box-sizing: border-box;
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      min-height: 44px;
       padding: 0;
       font-size: 1.5rem;
       line-height: 1;
@@ -639,7 +643,7 @@
       outline-offset: 2px;
     }
     .whats-new-title {
-      margin: 0 48px 8px 0;
+      margin: 0 56px 8px 0;
       font-size: 1.5rem;
       font-weight: 700;
     }

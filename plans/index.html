@@ -6,7 +6,8 @@
 <meta property="og:type" content="website"><meta property="og:title" content="Plans · Quiet Light"><meta property="og:description" content="What Free and Premium include in Quiet Light. Free to download; Premium is $9.99 a month in the US, and new subscribers can start with a 7-day free trial."><meta property="og:url" content="https://quietlight.app/plans/"><meta property="og:image" content="https://quietlight.app/images/og-image.png"><meta property="og:site_name" content="Quiet Light">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@QuietLightApp">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png"><link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
-<link rel="stylesheet" href="/css/site-nav.css?v=20261029">
+<link rel="stylesheet" href="/css/site-nav.css?v=20261223">
+<link rel="stylesheet" href="/css/site-motion.css?v=20261029">
 <style>:root {
       --text: #1A1A1A;
       --text-secondary: #57544E;
@@ -79,7 +80,11 @@ ul.plain li:first-child{border-top:none}
 .plans .card--premium{background:#FBF6EA}
 .comp-strip{margin-top:40px}
 .small{font-size:.92rem;color:var(--text-secondary);margin:6px 0 0;line-height:1.5}
-@media (min-width:64em){.plans{grid-template-columns:1fr 1fr;gap:24px}.card{padding:36px}.card h2{font-size:2rem}}</style></head>
+@media (min-width:64em){.plans{grid-template-columns:1fr 1fr;gap:24px}.card{padding:36px}.card h2{font-size:2rem}}
+@media (prefers-reduced-motion: reduce) {
+  .store-cta, .site-brand-icon, .site-social-link { transition: none; }
+  .store-cta:hover, .site-brand:hover .site-brand-icon, .site-social-link:hover { transform: none; filter: none; }
+}</style></head>
 <body class="page-plans"><div id="root"><main id="main-content"><div class="wrap"><p class="eyebrow">Plans</p><h1>Free, and Premium</h1>
 <p class="lede">Quiet Light is free to download. Premium adds Quiet Sun and Quiet Moon, and more room to write.</p>
 <div class="plans">
